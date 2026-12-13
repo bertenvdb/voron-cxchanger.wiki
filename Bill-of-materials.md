@@ -109,7 +109,8 @@ Rear gantry parts (XY joints, idlers, extrusions, hardware) are not listed yet; 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
 | FYSETC Chameleon X5 tool controller | 1 | No | Five heater outputs and five thermistor inputs |
-| Filament sensor | 5 | No | Model to be confirmed |
+| Omron D2F microswitch (filament sensor) | 5 | No | Suggested: D2F-01F, gold contacts and low operating force |
+| Bearing ball for the filament sensor | 5 | No | Diameter follows from the sensor housing design |
 | PC4-M6 fitting | 5 | No |  |
 | XT60 panel connector (24 V) | 1 | No |  |
 | USB-C panel socket | 1 | No |  |
