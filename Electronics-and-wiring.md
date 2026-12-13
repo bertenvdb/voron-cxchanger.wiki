@@ -14,6 +14,7 @@ Nothing on this page has been tested.
 Reference: [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/), connected to the Klipper host over USB.
 
 - 5 heater outputs (5 A max), 5 NTC inputs, 5 fan outputs, general purpose I/O for the filament sensors.
+- Filament sensor per lane: an Omron D2F microswitch pushed by a bearing ball. Suggested variant: D2F-01F (gold contacts for signal currents, low operating force).
 - Input 24 V, 15 A max. Five 48 W heaters draw 10 A together.
 
 Any board with five heater outputs and five thermistor inputs can do this job.
