@@ -2,6 +2,17 @@
 
 ## 2026-12-13
 
+### Plan change
+
+- Docks move from the rear to the front, on a 2020 crossbar on the gantry. Stock XY joints stay. The rear layout is parked in `alternatives/rear-docks`.
+- Six tools instead of five.
+- Added the front rail supports and fit coupon from minimal3dp/m3dp-changer (GPL-3.0).
+- Toolhead umbilical: past the rear right A/B drive and through the Z chain, in one piece.
+- ECAS04 proposed for the tube coupling on the modules.
+- New open points: X carriage and probe, sixth heater channel, 24 V supply.
+
+### Before the plan change
+
 - Filament sensors specified: Omron D2F microswitch with bearing ball.
 - Repository published. Reference design and personal build logs separated; documentation moved to the wiki.
 - Rear wall panel: PC4-M6 and cable holes only, no electrical connectors.
