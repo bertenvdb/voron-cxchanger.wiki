@@ -1,6 +1,6 @@
-# Hotend module with USB-C and PC4-M6
+# Hotend module with USB-C
 
-One module per tool: the CxChanger hotend module with a Bowden fitting and a USB-C board that carries heater and thermistor.
+One module per tool: the CxChanger hotend module with a tube coupling and a USB-C board that carries heater and thermistor.
 
 ## Where to get it
 
@@ -13,7 +13,16 @@ License on MakerWorld: **CC BY-NC-SA**. The design is a remix of GPL-3.0 work, s
 
 The designer states that it takes the Bambu Lab (P1 style) hotend and that the USB-C board is an off-the-shelf part from Taobao. The exact board is not named.
 
-## Check before buying five of everything
+## Tube coupling: ECAS04 (proposed)
+
+An ECAS04 collet instead of a PC4-M6 fitting on the module:
+
+- lower and lighter on the tool
+- play of the tube in the collet does not affect retraction, because the tool's coupling sits upstream of the drive gears
+
+Neither external design is drawn for it. The module needs its own seat and a clip that keeps the collet closed. A module drawn from the GPL-3.0 holder, not from the CC BY-NC-SA files, can be published in this repository. The rear wall and fanny pack keep PC4-M6.
+
+## Check before buying six of everything
 
 1. **Fit on 6.11.** The remix was published three days after the first 6.11 head and predates the corrected one (2026-09-29). Compare its coupling balls, magnets and hooks with [the 6.11 head](https://github.com/bertenvdb/voron-cxchanger/blob/main/cad/toolhead/printhead-6.11.step).
 2. **Board pinout.** Find out which contacts carry the heater and which the thermistor, and the current rating.
