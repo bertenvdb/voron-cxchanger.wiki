@@ -32,7 +32,7 @@ flowchart LR
 An enclosure on the outside of the rear wall, out of the heated chamber.
 
 - Outside: 5x PC4-M6, 1x XT60 (24 V), 1x USB-C.
-- Inside: tool controller board and 5 filament sensors.
+- Inside: tool controller board and 5 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
 
 ## Toolhead
 
