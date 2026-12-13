@@ -1,0 +1,122 @@
+# Bill of materials, 5 tools
+
+Same data as CSV: [bom.csv](https://github.com/bertenvdb/voron-cxchanger/blob/main/bom/bom.csv). Head quantities come from the 6.11 CAD assembly.
+
+Column **Funssor kit** refers to the [Funssor CxChanger 6.11 CNC kit](https://funssorlab.com/products/funssor-cxchanger-cnc-machined-parts-silver-color). The shop only says it includes what is in the photo:
+**Visible** = seen in the product photo, **Check** = verify when it arrives (do not order yet), **No** = buy separately.
+
+Rear gantry parts (XY joints, idlers, extrusions, hardware) are not listed yet; they follow from the rear gantry design.
+
+## Head: CNC mechanism
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Back plate, CNC | 1 | Visible |  |
+| Swing lever outer, CNC | 1 | Visible |  |
+| Swing lever inner, CNC | 1 | Visible |  |
+| Cover left, CNC | 1 | Visible |  |
+| Cover right, CNC | 1 | Visible |  |
+| Top magnet plate, CNC | 1 | Check |  |
+| Spring support plate, CNC | 1 | Check |  |
+
+## Head: drive
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| 36T extruder drive gear | 2 | Visible | CAD shows 3; the third belongs to the printed-arm alternative |
+| Compression spring | 1 | Visible |  |
+| Dowel pin 1.5 x 5 (coupling grooves) | 6 | Visible |  |
+| HGX 17T-44T compound gear | 1 | Check |  |
+| Dowel pin 3 x 16 | 2 | Check |  |
+| Dowel pin 3 x 24 | 1 | Check |  |
+| Bearing MR63ZZ 3 x 6 x 2.5 | 3 | Check |  |
+| Bearing 683ZZ 3 x 7 x 3 | 2 | Check | CAD count includes both arm alternatives |
+| N52 magnet 6 x 4 | 3 | Check | Conflict: ers-ye BOM lists 2x 6 x 6 in the back plate. Measure the pockets |
+| NEMA14 36 mm pancake stepper | 1 | No |  |
+
+## Head: fasteners
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Button head screw M3 x 22 | 4 | Check |  |
+| Button head screw M3 x 16 | 1 | Check |  |
+| Countersunk screw M3 x 16 | 1 | Check |  |
+| Socket head screw M3 x 15 | 2 | Check |  |
+| Socket head screw M3 x 8 | 2 | Check | CAD count includes both arm alternatives |
+| Socket head screw M2.5 x 14 | 2 | Check |  |
+| M3 nut | 3 | Check |  |
+| Washer 3.2 x 6 x 0.5 | 2 | Check | CAD count includes both arm alternatives |
+| M4 lock nut | 1 | Check |  |
+| M4 hollow bolt (spring rod) | 1 | Check |  |
+| M4 hex standoff 10 mm | 2 | Check |  |
+| M4 hex standoff 14 mm | 1 | Check |  |
+
+## Head: cooling and sensors
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| 2510 fan 24 V (heatsink) | 1 | No |  |
+| 4020 blower 24 V (part cooling) | 1 | No |  |
+| Micro switch (filament / pickup detection) | 1 | No | Upstream uses an Omron type |
+| Cartographer probe | 1 | No | Replaces the eddy probe in the CAD; mount to be designed |
+
+## Hotend modules (5x)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock | 5 | No |  |
+| Socket head screw M3 x 22 | 10 | No |  |
+| Socket head screw M3 x 10, ferromagnetic (12.9) | 10 | No | Docking hooks; stainless will not hold |
+| M3 nut | 20 | No |  |
+| N52 magnet 6 x 4 | 15 | No |  |
+| Round head pin 3 x 4 (coupling balls) | 15 | No |  |
+| PTFE tube ID 2 / OD 4 | TBD | No | Length follows from routing |
+
+## USB-C and PC4-M6 per module (from external listing, unverified)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| USB-C breakout board | 5 | No | Exact board not named by the designer |
+| USB-C cable, screw lock, e-marked 5 A | 5 | No | Length follows from routing |
+| PC4-M6 fitting | 5 | No |  |
+| M6 heat-set insert | 5 | No | Only for the heat-set insert variant |
+
+## Docks (5x), final design open
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Round head pin with M3 female thread, OD 5, length 18-20 | 5 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README) |
+| N52 magnet 6 x 4 | 5 | No |  |
+| 2510 fan 24 V (dock cooling) | 5 | No | Enclosed printer |
+| Silicone strip 10 x 2 mm, about 100 mm | 1 | No | Nozzle plugs |
+| Mounting hardware | TBD | No | Follows from the rear dock design |
+
+## Toolhead electronics
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| USB toolboard with its own umbilical | 1 | No | Nitehawk-36 or Nitehawk SB v2; neither fit checked in CAD |
+
+## Rear wall panel (being designed)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| PC4-M6 fitting | 5 | No |  |
+| Grommet or brush for the cable holes, with strain relief | TBD | No | Follows from the panel design |
+
+## Fanny pack (being designed)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| FYSETC Chameleon X5 tool controller | 1 | No | Five heater outputs and five thermistor inputs |
+| Filament sensor | 5 | No | Model to be confirmed |
+| PC4-M6 fitting | 5 | No |  |
+| XT60 panel connector (24 V) | 1 | No |  |
+| USB-C panel socket | 1 | No |  |
+| Fuse for the 24 V feed, at the power supply | 1 | No | Size it to the wire |
+
+## Nozzle offset calibration (open)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| XY/Z offset calibrator for 5 nozzles: switch or ball probe, or camera | 1 | No | Not chosen. Cartographer does not measure XY offsets between tools |
