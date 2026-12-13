@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- Filament sensors specified: Omron D2F microswitch with bearing ball.
 - Repository published. Reference design and personal build logs separated; documentation moved to the wiki.
 - Rear wall panel: PC4-M6 and cable holes only, no electrical connectors.
 - Added the fanny pack concept: Chameleon X5, five filament sensors, XT60 and USB-C.
