@@ -1,12 +1,12 @@
 # Voron-CxChanger
 
-A 5-tool hotend changer with rear docks for the Voron 2.4 and derived printers, based on CxChanger 6.11.
+A 6-tool hotend changer with front docks for the Voron 2.4 and derived printers, based on CxChanger 6.11.
 
 **Status:** design phase. Not buildable yet.
 
 - [Design](Design)
 - [Electronics and wiring](Electronics-and-wiring)
-- [Rear docks](Rear-docks)
+- [Docks](Docks)
 - [USB-C hotend module](USB-C-hotend-module)
 - [Build plan](Build-plan)
 - [Bill of materials](Bill-of-materials)
