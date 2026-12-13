@@ -3,7 +3,7 @@
 **Design**
 - [Overview](Design)
 - [Electronics and wiring](Electronics-and-wiring)
-- [Rear docks](Rear-docks)
+- [Docks](Docks)
 - [USB-C hotend module](USB-C-hotend-module)
 
 **Build**
