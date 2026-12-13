@@ -1,11 +1,11 @@
-# Bill of materials, 5 tools
+# Bill of materials, 6 tools
 
 Same data as CSV: [bom.csv](https://github.com/bertenvdb/voron-cxchanger/blob/main/bom/bom.csv). Head quantities come from the 6.11 CAD assembly.
 
 Column **Funssor kit** refers to the [Funssor CxChanger 6.11 CNC kit](https://funssorlab.com/products/funssor-cxchanger-cnc-machined-parts-silver-color). The shop only says it includes what is in the photo:
 **Visible** = seen in the product photo, **Check** = verify when it arrives (do not order yet), **No** = buy separately.
 
-Rear gantry parts (XY joints, idlers, extrusions, hardware) are not listed yet; they follow from the rear gantry design.
+Parts for the parked [rear docks option](https://github.com/bertenvdb/voron-cxchanger/tree/main/alternatives/rear-docks) are not listed.
 
 ## Head: CNC mechanism
 
@@ -58,38 +58,54 @@ Rear gantry parts (XY joints, idlers, extrusions, hardware) are not listed yet; 
 | 2510 fan 24 V (heatsink) | 1 | No |  |
 | 4020 blower 24 V (part cooling) | 1 | No |  |
 | Micro switch (filament / pickup detection) | 1 | No | Upstream uses an Omron type |
-| Cartographer probe | 1 | No | Replaces the eddy probe in the CAD; mount to be designed |
+| Cartographer probe | 1 | No | Replaces the eddy probe in the CAD; mounted on the X carriage |
 
-## Hotend modules (5x)
+## X carriage (being designed)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock | 5 | No |  |
-| Socket head screw M3 x 22 | 10 | No |  |
-| Socket head screw M3 x 10, ferromagnetic (12.9) | 10 | No | Docking hooks; stainless will not hold |
-| M3 nut | 20 | No |  |
-| N52 magnet 6 x 4 | 15 | No |  |
-| Round head pin 3 x 4 (coupling balls) | 15 | No |  |
+| Printed carriage: TAP-equivalent depth, belt anchors, Cartographer mount | 1 | No | Not needed if TAP is kept; hardware follows from the design |
+
+## Hotend modules (6x)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock | 6 | No |  |
+| Socket head screw M3 x 22 | 12 | No |  |
+| Socket head screw M3 x 10, ferromagnetic (12.9) | 12 | No | Docking hooks; stainless will not hold |
+| M3 nut | 24 | No |  |
+| N52 magnet 6 x 4 | 18 | No |  |
+| Round head pin 3 x 4 (coupling balls) | 18 | No |  |
 | PTFE tube ID 2 / OD 4 | TBD | No | Length follows from routing |
 
-## USB-C and PC4-M6 per module (from external listing, unverified)
+## USB-C and tube coupling per module (module design open)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| USB-C breakout board | 5 | No | Exact board not named by the designer |
-| USB-C cable, screw lock, e-marked 5 A | 5 | No | Length follows from routing |
-| PC4-M6 fitting | 5 | No |  |
-| M6 heat-set insert | 5 | No | Only for the heat-set insert variant |
+| USB-C breakout board | 6 | No | Board of the external module design is not named |
+| USB-C cable, screw lock, e-marked 5 A | 6 | No | Length follows from routing |
+| ECAS04 push-in collet with retaining clip | 6 | No | Proposed; needs its own seat in the module |
+| PC4-M6 fitting and M6 heat-set insert | 6 | No | Only if the module keeps PC4-M6 instead of ECAS04 |
 
-## Docks (5x), final design open
+## Front rail on the gantry (350)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| Round head pin with M3 female thread, OD 5, length 18-20 | 5 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README) |
-| N52 magnet 6 x 4 | 5 | No |  |
-| 2510 fan 24 V (dock cooling) | 5 | No | Enclosed printer |
-| Silicone strip 10 x 2 mm, about 100 mm | 1 | No | Nozzle plugs |
-| Mounting hardware | TBD | No | Follows from the rear dock design |
+| 2020 extrusion, 400 mm | 1 | No | Ends square and deburred |
+| Button head screw M5 x 40 | 4 | No | Replace four M5 x 16 on the stock gantry; for the minimal3dp supports |
+| Button head screw M5, rail clamp | 4 | No | Length follows from the T-nut and profile |
+| T-nut M5 for 2020 | 4 | No |  |
+| Washer M5, max. 10 mm outside | 4 | No |  |
+
+## Docks (6x), design open
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Round head pin with M3 female thread, OD 5, length 18-20 | 6 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README) |
+| N52 magnet 6 x 4 | 6 | No |  |
+| 2510 fan 24 V (dock cooling) | 6 | No | Enclosed printer |
+| Silicone strip 10 x 2 mm, about 120 mm | 1 | No | Nozzle plugs |
+| Dock screws, inserts and T-nuts | TBD | No | Follows from the dock design |
 
 ## Toolhead electronics
 
@@ -101,23 +117,30 @@ Rear gantry parts (XY joints, idlers, extrusions, hardware) are not listed yet; 
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| PC4-M6 fitting | 5 | No |  |
+| PC4-M6 fitting | 6 | No |  |
 | Grommet or brush for the cable holes, with strain relief | TBD | No | Follows from the panel design |
 
 ## Fanny pack (being designed)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| FYSETC Chameleon X5 tool controller | 1 | No | Five heater outputs and five thermistor inputs |
-| Omron D2F microswitch (filament sensor) | 5 | No | Suggested: D2F-01F, gold contacts and low operating force |
-| Bearing ball for the filament sensor | 5 | No | Diameter follows from the sensor housing design |
-| PC4-M6 fitting | 5 | No |  |
+| FYSETC Chameleon X5 tool controller | 1 | No | Five heater outputs and five thermistor inputs: tools 1 to 5 |
+| Omron D2F microswitch (filament sensor) | 6 | No | Suggested: D2F-01F, gold contacts and low operating force |
+| Bearing ball for the filament sensor | 6 | No | Diameter follows from the sensor housing design |
+| PC4-M6 fitting | 6 | No |  |
 | XT60 panel connector (24 V) | 1 | No |  |
 | USB-C panel socket | 1 | No |  |
 | Fuse for the 24 V feed, at the power supply | 1 | No | Size it to the wire |
+
+## Sixth tool and power (open)
+
+| Item | Qty | Funssor kit | Note |
+|---|---:|---|---|
+| Sixth heater and thermistor channel | 1 | No | Proposed: a spare output of the mainboard |
+| 24 V power supply with headroom for six heaters | 1 | No | 6 x 48 W = 288 W; a 200 W LRS-200-24 is too small |
 
 ## Nozzle offset calibration (open)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| XY/Z offset calibrator for 5 nozzles: switch or ball probe, or camera | 1 | No | Not chosen. Cartographer does not measure XY offsets between tools |
+| XY/Z offset calibrator for 6 nozzles: switch or ball probe, or camera | 1 | No | Not chosen. Cartographer does not measure XY offsets between tools |
