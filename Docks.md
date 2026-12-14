@@ -1,44 +1,37 @@
 # Docks
 
-Six stations at the front, on a crossbar that is part of the moving gantry. The docks move with the gantry in Z and have a fixed position in X and Y, in front of the bed. Stock XY joints and frame stay.
+Docks at the front, on a crossbar carried by replacement front idlers, so they move with the gantry in Z and have a fixed position in X and Y in front of the bed. Stock XY joints and frame stay. **The stock front idlers are replaced.**
 
-**Nothing here has been printed or tested. All numbers come from CAD.**
+**Nothing here has been printed or tested.**
 
-## Front rail
+## Front crossbar
 
-From [minimal3dp/m3dp-changer](https://github.com/minimal3dp/m3dp-changer), files in [cad/dock/front-rail](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/dock/front-rail).
+Based on the [Voron 2.4 CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn, a remix of the ["Chunky Alpaca" tensioners](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners) by TheVoronModder, with the [tensioner cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) by Zett.
 
-- Two printed supports carry a 400 mm length of 2020 extrusion and pass around the vertical Z belts.
-- Stock front idlers and upper Z belt clamps stay.
-- On the gantry, four M5x40 screws replace four M5x16.
-- Print `front-gantry-fit-coupon.stl` first.
+These files are not in the repository because no license was verified. Download them from Printables; names and quantities as used in this build are in the [Print list](Print-list).
 
-The other route is a front idler with an integrated crossbar bracket, for example [this adapter on Printables](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) for "Chunky Alpaca" idlers (no license shown).
+Not checked yet:
 
-## Clearances in the source CAD (350)
+- door clearance, nozzle clearance to the bed and Z range with this crossbar
+- profile and length of the crossbar, and the hardware (see [Bill of materials](Bill-of-materials))
+- belt path, tension and gantry squareness after replacing the front idlers
 
-| What | Value |
-|---|---:|
-| Bare rail to closed front door | 3.5 mm |
-| Parked nozzle pad to front edge of the bed | 3.9 mm |
-| Rail clamp to front upper frame bar, at Z 310 | 4.2 mm |
-| Support arm to Z belt | 2.1 mm |
-| Usable Y | about 324 mm |
-| Rear of the bed out of nozzle reach | about 6 mm |
+## Dock
 
-These apply to the source's modules and a head on TAP with an 11 mm adapter. Measure your own door, bed position and belts. Nothing may stick out past the front face of the rail, including dock fans and screws.
+Own drawing for **eight stations**, derived from a [CxChanger dock remix](https://www.printables.com/model/1904859-cxchanger-dock): [cad/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/dock) and [stl/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/dock). The plate is 249 x 74.7 x 6 mm and is meant to carry dock fans. Six stations are used in this build.
 
-## Six stations
+**Not complete: the bottom part still has to be drawn.**
+
+## Station spacing
 
 | Build | Station pitch |
 |---|---|
-| Upstream front dock, plain holder, 4 stations | 30 mm |
-| minimal3dp, plain holder, 6 stations | 34 and 38 mm |
+| This dock, 249 mm for 8 stations | about 31 mm |
+| Upstream front dock, plain holder | 30 mm |
+| minimal3dp, plain holder | 34 and 38 mm |
 | windy0220, USB-C modules, Trident | about 55 mm |
 
-At 55 mm, six stations take about 330 mm. The free rail between the two support clamps is 352 mm (from the source's bracket script). It fits on paper with about 11 mm on each side; check with the real module. minimal3dp reports interference with a loaded neighbour at 30 mm.
-
-The USB-C modules are bulkier at the top than the plain holder, with a plug and a tube coupling. Check pickup and neighbour clearance with the real part.
+**Open risk.** minimal3dp reports that a loaded approach at 30 mm pitch hits the neighbouring tool, with the plain holder, and moved to 34/38 mm for that reason. The USB-C modules are bulkier still, with a plug and a tube coupling. Check pickup and neighbour clearance with two real modules before printing the full dock.
 
 ## Cables and tubes
 
@@ -56,8 +49,8 @@ Every tool keeps its USB-C cable and PTFE tube, both coming from the rear wall p
 | `dock_dodge_y` | 14 |
 | `dock_safe_y` | 30 |
 
-Starting values only. They belong to another machine and module.
+Starting values only. They belong to another machine, dock and module.
 
 ## Docks at the rear (parked)
 
-If the front position turns out to be too much in the way, the docks could move to the rear. That is more than moving the rail: the rear layout puts the changer on the rear side of the X beam, with its own XY joints, another head mounting and about 300 mm of usable Y. Files and measurements: [alternatives/rear-docks](https://github.com/bertenvdb/voron-cxchanger/tree/main/alternatives/rear-docks).
+If the front position turns out to be too much in the way, the docks could move to the rear. That is more than moving the dock: the rear layout puts the changer on the rear side of the X beam, with its own XY joints, another head mounting and about 300 mm of usable Y. Files and measurements: [alternatives/rear-docks](https://github.com/bertenvdb/voron-cxchanger/tree/main/alternatives/rear-docks).
