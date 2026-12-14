@@ -2,25 +2,24 @@
 
 Material: ASA or ABS. Upstream settings: 4 walls, 60 % infill. None of these parts has been printed and verified for this project. Files are in [`stl`](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl).
 
-## Print now (fit tests)
+## Print now (fit test)
 
 | File | Qty | Purpose |
 |---|---:|---|
-| `coupons/insert-coupon-4p3.stl` … `4p7.stl` | 1 | Pick the bore for your M3 heat-set inserts |
 | `hotend-module/hotend-holder.stl` | 1 | Fit reference for the coupling. The six final modules are the [USB-C version](USB-C-hotend-module) |
 
-## Front idlers and crossbar (download from Printables)
+## Front idlers and crossbar
 
-Not in this repository, see [Docks](Docks). A `[a]` prefix means accent colour.
+In [`stl/crossbar`](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/crossbar), CC BY 4.0. A `[a]` prefix means accent colour.
 
-| File name as used here | Qty | Source |
+| File | Qty | Source |
 |---|---:|---|
-| `z-idler_body_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
-| `z-idler_tension_plate_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
-| `z-idler_bearing_pack_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
-| `crossbar_adapter_left.stl` | 1 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
-| `crossbar_adapter_right.stl` | 1 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
-| `[a]_z-idler_cover_x2.stl` | 2 | [tensioner cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) |
+| `crossbar/front_idler_body_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `crossbar/front_idler_tension_plate_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `crossbar/front_idler_bearing_pack_x2.stl` | 2 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `crossbar/crossbar_adapter_left.stl` | 1 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `crossbar/crossbar_adapter_right.stl` | 1 | [front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `crossbar/[a]_front_idler_cover_x2.stl` | 2 | [tensioner cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) |
 
 ## Do not print yet
 
