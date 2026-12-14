@@ -9,21 +9,15 @@ Nothing on this page has been tested.
 | Per hotend module | 4 | 2x heater (24 V, 48 W for a P1 style heater, 2 A), 2x thermistor |
 | Toolhead umbilical | 4 | 24 V, GND/shield, USB D+, USB D- |
 
-## Tool controller
+## Tool controllers
 
-Reference: [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/), connected to the Klipper host over USB.
+Two [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/) boards in the fanny pack: 10 heater outputs and 10 thermistor inputs, enough for eight tools.
 
-- 5 heater outputs (5 A max), 5 NTC inputs, 5 fan outputs, general purpose I/O for the filament sensors.
+- The first connects to the Klipper host over USB and runs as USB-to-CAN bridge. The second connects to the first over CAN. One USB cable to the host.
+- CAN needs 120 ohm termination at both ends. Check it on both boards.
+- Per board: 5 heater outputs (5 A max), 5 NTC inputs, 5 fan outputs, general purpose I/O, 24 V input 15 A max.
+- One fuse per heater output: the board only has a single 15 A input fuse.
 - Filament sensor per lane: an Omron D2F microswitch pushed by a bearing ball. Suggested variant: D2F-01F (gold contacts for signal currents, low operating force).
-- Input 24 V, 15 A max.
-
-## The sixth tool
-
-The Chameleon X5 stops at five heaters. Not decided yet:
-
-- A free heater output and thermistor input on the mainboard. Needs a 4-wire run from the fanny pack to the electronics bay.
-- A second small board in the fanny pack.
-- A controller with six or more channels instead of the X5.
 
 ## 24 V power
 
@@ -31,13 +25,22 @@ The Chameleon X5 stops at five heaters. Not decided yet:
 |---|---:|---:|
 | One P1 style heater | 48 W | 2 A |
 | Six heaters at the same time | 288 W | 12 A |
+| Eight heaters at the same time | 384 W | 16 A |
 | Mean Well LRS-200-24 | 200 W | 8.8 A |
+| Mean Well LRS-450-24 | 450 W | 18.8 A |
+| Mean Well LRS-600-24 | 600 W | 25 A |
 
-The heaters alone exceed an LRS-200-24, before motors, fans and boards. Check which supply the printer has.
+Reference: an **LRS-600-24** in the electronics bay instead of the 200 W supply. With eight tools the load is about 480 W: 384 W heaters, about 6 W for the two tool boards and about 90 W for the rest of the printer (the last two are estimates). An LRS-450-24 is enough for six tools.
+
+- One 24 V cable, 2.5 mm², with XT60 from the supply to the fanny pack. Fuse it at the supply: 20 A.
+- Mains inlet fuse: 10 A slow-blow on 230 V, never above the inlet rating. The LRS-600-24 data sheet gives 7.5 A at 230 V, and the bed heater comes on top. The figures differ on 115 V.
+- Set the 115/230 V selector of the supply before first power-up.
+- Size is 225 x 124 x 41 mm against 215 x 115 x 30 mm for the LRS-200-24. New brackets are needed. It has a fan: keep the airflow free.
 
 ## Safety rules
 
 - Fuse the 24 V feed to the fanny pack **at the power supply**, rated for the wire used.
+- Fuse every heater output separately.
 - A tool module's USB-C socket carries heater power. Never connect it to a USB device, and label both ends.
 - Never plug or unplug under power.
 - Strain relief on every cable at the rear wall and at the module.
