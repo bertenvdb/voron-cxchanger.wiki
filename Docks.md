@@ -13,12 +13,13 @@ The meshes are in [stl/crossbar](https://github.com/bertenvdb/voron-cxchanger/tr
 Not checked yet:
 
 - door clearance, nozzle clearance to the bed and Z range with this crossbar
-- profile and length of the crossbar, and the hardware (see [Bill of materials](Bill-of-materials))
+- length of the 2020 crossbar (about 426 mm from CAD, not measured) and the hardware (see [Bill of materials](Bill-of-materials))
+- the Chunky Alpaca parts against the belts: a CAD model shows contact, see the [model measurements](https://github.com/bertenvdb/voron-cxchanger/tree/main/builds/bertenvdb/design)
 - belt path, tension and gantry squareness after replacing the front idlers
 
 ## Dock
 
-Own drawing for **eight stations**, derived from a [CxChanger dock remix](https://www.printables.com/model/1904859-cxchanger-dock): [cad/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/dock) and [stl/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/dock). The plate is 249 x 74.7 x 6 mm and is meant to carry dock fans. Six stations are used in this build.
+Own drawing for **eight stations**, derived from a [CxChanger dock remix](https://www.printables.com/model/1904859-cxchanger-dock): [cad/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/dock) and [stl/dock](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/dock). The plate is 249 x 74.7 x 6 mm and is meant to carry dock fans. All eight are used in this build.
 
 **Not complete: the bottom part still has to be drawn.**
 
@@ -31,7 +32,9 @@ Own drawing for **eight stations**, derived from a [CxChanger dock remix](https:
 | minimal3dp, plain holder | 34 and 38 mm |
 | windy0220, USB-C modules, Trident | about 55 mm |
 
-**Open risk.** minimal3dp reports that a loaded approach at 30 mm pitch hits the neighbouring tool, with the plain holder, and moved to 34/38 mm for that reason. The USB-C modules are bulkier still, with a plug and a tube coupling. Check pickup and neighbour clearance with two real modules before printing the full dock.
+**Open risk, and it decides whether eight tools work.** minimal3dp reports that a loaded approach at 30 mm pitch hits the neighbouring tool, with the plain holder, and moved to 34/38 mm for that reason. The USB-C modules are bulkier still, with a plug and a tube coupling. Check pickup and neighbour clearance with two real modules before printing the full dock.
+
+There is room to widen the 249 mm plate, but not without limit: with about 350 mm of X travel, eight stations can be at most about 50 mm apart (7 x 50 = 350). The 55 mm that windy0220 uses would not fit (7 x 55 = 385). Measure the module width with plug and tube coupling first.
 
 ## Cables and tubes
 
