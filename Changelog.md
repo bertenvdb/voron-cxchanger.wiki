@@ -2,7 +2,8 @@
 
 ## 2026-12-14
 
-- Crossbar: front idlers based on the "Chunky Alpaca" tensioners with a crossbar adapter replace the minimal3dp rail supports. Download from Printables.
+- Crossbar: front idlers based on the "Chunky Alpaca" tensioners with a crossbar adapter replace the minimal3dp rail supports. Meshes in `stl/crossbar` (CC BY 4.0).
+- Removed the test coupons in `stl/coupons`.
 - Dock: own plate for eight stations, derived from a CxChanger dock remix; bottom part still to be drawn.
 - Removed the minimal3dp two-station module, the front rail supports and the upstream 4-station dock.
 - Tool electronics: two Chameleon X5 boards, one USB and one 24 V cable to the fanny pack.
