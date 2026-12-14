@@ -87,25 +87,22 @@ Parts for the parked [rear docks option](https://github.com/bertenvdb/voron-cxch
 | ECAS04 push-in collet with retaining clip | 6 | No | Proposed; needs its own seat in the module |
 | PC4-M6 fitting and M6 heat-set insert | 6 | No | Only if the module keeps PC4-M6 instead of ECAS04 |
 
-## Front rail on the gantry (350)
+## Front crossbar on the gantry (to be completed)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| 2020 extrusion, 400 mm | 1 | No | Ends square and deburred |
-| Button head screw M5 x 40 | 4 | No | Replace four M5 x 16 on the stock gantry; for the minimal3dp supports |
-| Button head screw M5, rail clamp | 4 | No | Length follows from the T-nut and profile |
-| T-nut M5 for 2020 | 4 | No |  |
-| Washer M5, max. 10 mm outside | 4 | No |  |
+| Crossbar, profile and length to be confirmed | 1 | No | Carried by the Chunky Alpaca based front idlers |
+| Front idler and crossbar hardware: bearings, pins, screws, inserts, nuts | TBD | No | To be completed |
 
-## Docks (6x), design open
+## Dock, 6 stations in use (to be completed)
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| Round head pin with M3 female thread, OD 5, length 18-20 | 6 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README) |
-| N52 magnet 6 x 4 | 6 | No |  |
-| 2510 fan 24 V (dock cooling) | 6 | No | Enclosed printer |
-| Silicone strip 10 x 2 mm, about 120 mm | 1 | No | Nozzle plugs |
-| Dock screws, inserts and T-nuts | TBD | No | Follows from the dock design |
+| Round head pin with M3 female thread, OD 5, length 18-20 | 6 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README). Upstream dock BOM; check against the new dock |
+| N52 magnet 6 x 4 | 6 | No | Upstream dock BOM; check against the new dock |
+| 2510 fan 24 V (dock cooling) | 6 | No | Upstream dock BOM; check against the new dock |
+| Silicone strip 10 x 2 mm, about 120 mm | 1 | No | Upstream dock BOM; check against the new dock |
+| Dock screws, inserts and T-nuts | TBD | No | To be completed with the bottom part of the dock |
 
 ## Toolhead electronics
 
@@ -124,20 +121,24 @@ Parts for the parked [rear docks option](https://github.com/bertenvdb/voron-cxch
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| FYSETC Chameleon X5 tool controller | 1 | No | Five heater outputs and five thermistor inputs: tools 1 to 5 |
+| FYSETC Chameleon X5 tool controller | 2 | No | 10 heater and 10 thermistor channels. One on USB as USB-to-CAN bridge, one on CAN |
 | Omron D2F microswitch (filament sensor) | 6 | No | Suggested: D2F-01F, gold contacts and low operating force |
 | Bearing ball for the filament sensor | 6 | No | Diameter follows from the sensor housing design |
 | PC4-M6 fitting | 6 | No |  |
 | XT60 panel connector (24 V) | 1 | No |  |
 | USB-C panel socket | 1 | No |  |
-| Fuse for the 24 V feed, at the power supply | 1 | No | Size it to the wire |
+| Fuse for the 24 V feed, at the power supply | 1 | No | 20 A with 2.5 mm2 wire |
+| Inline fuse and holder, one per heater output | 6 | No | Heater draws 2 A at 24 V; rating to be chosen |
+| CAN cable between the two tool controllers | 1 | No | Short; 120 ohm termination at both ends |
 
-## Sixth tool and power (open)
+## Power
 
 | Item | Qty | Funssor kit | Note |
 |---|---:|---|---|
-| Sixth heater and thermistor channel | 1 | No | Proposed: a spare output of the mainboard |
-| 24 V power supply with headroom for six heaters | 1 | No | 6 x 48 W = 288 W; a 200 W LRS-200-24 is too small |
+| Mean Well LRS-600-24 power supply | 1 | No | Replaces an LRS-200-24. An LRS-450-24 is enough for six tools |
+| Printed mounting brackets for the power supply | TBD | No | To be designed; larger than an LRS-200 |
+| 24 V cable 2.5 mm2 to the fanny pack | TBD | No | Length follows from routing |
+| Mains inlet fuse, 10 A slow-blow | 1 | No | 230 V. Do not exceed the inlet rating |
 
 ## Nozzle offset calibration (open)
 
