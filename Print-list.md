@@ -6,7 +6,7 @@ Material: ASA or ABS. Upstream settings: 4 walls, 60 % infill. None of these par
 
 | File | Qty | Purpose |
 |---|---:|---|
-| `hotend-module/hotend-holder.stl` | 1 | Fit reference for the coupling. The six final modules are the [USB-C version](USB-C-hotend-module) |
+| `hotend-module/hotend-holder.stl` | 1 | Fit reference for the coupling. The eight final modules are the [USB-C version](USB-C-hotend-module) |
 
 ## Front idlers and crossbar
 
@@ -32,7 +32,7 @@ In [`stl/crossbar`](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/c
 | File | Qty | Remarks |
 |---|---:|---|
 | `toolhead/part-cooling-duct.stl` | 1 | Contains a second 0.4 mm body (28.6 x 17 mm), probably a bridging layer; check in the slicer. The carriage and probe choice may force changes |
-| USB-C hotend module (external download) | 1, then 5 | Build and test one before printing the rest |
+| USB-C hotend module (external download) | 1, then 7 | Build and test one before printing the rest |
 
 ## Still to be designed
 
