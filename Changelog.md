@@ -2,6 +2,8 @@
 
 ## 2026-12-14
 
+- Eight tools and eight docks instead of six.
+- Measurements and checks from a frame, gantry and top hat CAD model added under `builds/bertenvdb/design`.
 - Crossbar: front idlers based on the "Chunky Alpaca" tensioners with a crossbar adapter replace the minimal3dp rail supports. Meshes in `stl/crossbar` (CC BY 4.0).
 - Removed the test coupons in `stl/coupons`.
 - Dock: own plate for eight stations, derived from a CxChanger dock remix; bottom part still to be drawn.
