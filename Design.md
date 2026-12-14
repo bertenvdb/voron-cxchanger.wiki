@@ -3,10 +3,10 @@
 ## Concept
 
 - One CxChanger 6.11 head with the extruder drive. Only the hotend module changes.
-- Six hotend modules parked in [docks at the front](Docks), on a 2020 crossbar on the moving gantry.
-- Stock XY joints, front idlers and frame.
+- Six hotend modules parked in [docks at the front](Docks), on a crossbar carried by replacement front idlers on the moving gantry.
+- Stock XY joints and frame. The front idlers are replaced.
 - A Cartographer probe on the head. The upstream design probes with a microswitch and needs an empty head for that; with Cartographer the machine can also probe with a tool mounted, so one tool works without any dock.
-- Open: the front rail design comes from a build with TAP. See [X carriage](#x-carriage-and-probe).
+- Open: how far the head has to sit from the X beam with this crossbar and dock. See [X carriage](#x-carriage-and-probe).
 
 ## Filament and tool cables
 
@@ -16,10 +16,13 @@ flowchart LR
     FP1 --> DF[6 filament sensors]
     DF --> RW[Rear wall PC4-M6]
     RW -->|PTFE| M[6 hotend modules]
-    M ---|tools 1 to 5, 4 wires each| X5[Chameleon X5]
-    M ---|tool 6, open| H6[Sixth heater channel]
-    PSU[24 V PSU] -->|XT60| X5
-    PI[Raspberry Pi] -->|USB-C| X5
+    M ---|4 wires per tool| A[Chameleon X5 no. 1]
+    M ---|4 wires per tool| B[Chameleon X5 no. 2]
+    A ---|CAN| B
+    PSU[24 V PSU] -->|one XT60 cable| SPLIT[24 V split in the fanny pack]
+    SPLIT --> A
+    SPLIT --> B
+    PI[Raspberry Pi] -->|USB-C| A
 ```
 
 ## Rear wall panel (being designed)
@@ -35,7 +38,7 @@ flowchart LR
 An enclosure on the outside of the rear wall, out of the heated chamber.
 
 - Outside: 6x PC4-M6, 1x XT60 (24 V), 1x USB-C.
-- Inside: tool controller board and 6 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
+- Inside: two [tool controller boards](Electronics-and-wiring), a fuse per heater output and 6 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
 
 ## Toolhead
 
@@ -46,17 +49,17 @@ An enclosure on the outside of the rear wall, out of the heated chamber.
 
 ## X carriage and probe
 
-The front rail design assumes TAP with an 11 mm adapter, which sets how far the head sits from the X beam. Two options, not decided:
+The crossbar bracket and dock set how far the head has to sit from the X beam. That has not been determined yet. Two options, not decided:
 
-- An own carriage with Cartographer that reproduces this depth and holds the belts.
-- Keep TAP and use the source's adapter.
+- An own carriage with Cartographer that has this depth and holds the belts.
+- TAP, after checking the depth.
 
 Details: [cad/x-carriage](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/x-carriage).
 
 ## Open points
 
-- [Dock station](Docks) for the USB-C module.
-- X carriage: own with Cartographer, or keep TAP.
-- Sixth heater channel and 24 V supply, see [Electronics and wiring](Electronics-and-wiring).
+- [Dock spacing](Docks) with the USB-C module, and the bottom part of the dock.
+- Clearances of the new crossbar.
+- X carriage: own with Cartographer, or TAP.
 - Method for nozzle XY/Z offset calibration.
-- Power and wiring of the six dock fans.
+- Power and wiring of the dock fans.
