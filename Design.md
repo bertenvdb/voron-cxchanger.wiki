@@ -3,7 +3,7 @@
 ## Concept
 
 - One CxChanger 6.11 head with the extruder drive. Only the hotend module changes.
-- Six hotend modules parked in [docks at the front](Docks), on a crossbar carried by replacement front idlers on the moving gantry.
+- Eight hotend modules parked in [docks at the front](Docks), on a crossbar carried by replacement front idlers on the moving gantry.
 - Stock XY joints and frame. The front idlers are replaced.
 - A Cartographer probe on the head. The upstream design probes with a microswitch and needs an empty head for that; with Cartographer the machine can also probe with a tool mounted, so one tool works without any dock.
 - Open: how far the head has to sit from the X beam with this crossbar and dock. See [X carriage](#x-carriage-and-probe).
@@ -12,10 +12,10 @@
 
 ```mermaid
 flowchart LR
-    S[6 spools] -->|PTFE| FP1[Fanny pack PC4-M6]
-    FP1 --> DF[6 filament sensors]
+    S[8 spools] -->|PTFE| FP1[Fanny pack PC4-M6]
+    FP1 --> DF[8 filament sensors]
     DF --> RW[Rear wall PC4-M6]
-    RW -->|PTFE| M[6 hotend modules]
+    RW -->|PTFE| M[8 hotend modules]
     M ---|4 wires per tool| A[Chameleon X5 no. 1]
     M ---|4 wires per tool| B[Chameleon X5 no. 2]
     A ---|CAN| B
@@ -27,18 +27,19 @@ flowchart LR
 
 ## Rear wall panel (being designed)
 
-- 6x PC4-M6 for filament.
+- 8x PC4-M6 for filament.
 - Holes for the tool cables. No electrical connectors in the wall.
 - Every cable needs strain relief at the wall. The cables move with the gantry and end directly on the board terminals.
 - Line the holes (grommets or a brush) against chafing and heat loss.
-- The six cables and tubes run from here over the gantry to the front. See [Docks](Docks).
+- Room on the top hat rear wall, from a CAD model: 90 mm free height next to the cutout, 54 mm above it.
+- The eight cables and tubes run from here over the gantry to the front. See [Docks](Docks).
 
 ## Fanny pack (being designed)
 
 An enclosure on the outside of the rear wall, out of the heated chamber.
 
-- Outside: 6x PC4-M6, 1x XT60 (24 V), 1x USB-C.
-- Inside: two [tool controller boards](Electronics-and-wiring), a fuse per heater output and 6 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
+- Outside: 8x PC4-M6, 1x XT60 (24 V), 1x USB-C.
+- Inside: two [tool controller boards](Electronics-and-wiring), a fuse per heater output and 8 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
 
 ## Toolhead
 
