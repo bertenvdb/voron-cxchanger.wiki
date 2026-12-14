@@ -11,12 +11,13 @@ Nothing on this page has been tested.
 
 ## Tool controllers
 
-Two [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/) boards in the fanny pack: 10 heater outputs and 10 thermistor inputs, enough for eight tools.
+Two [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/) boards in the fanny pack: 10 heater outputs and 10 thermistor inputs, of which eight are used.
 
 - The first connects to the Klipper host over USB and runs as USB-to-CAN bridge. The second connects to the first over CAN. One USB cable to the host.
 - CAN needs 120 ohm termination at both ends. Check it on both boards.
 - Per board: 5 heater outputs (5 A max), 5 NTC inputs, 5 fan outputs, general purpose I/O, 24 V input 15 A max.
 - One fuse per heater output: the board only has a single 15 A input fuse.
+- [FYSETC documents](https://docs.fysetc.com/en/article/chameleon-x5-12smdty/) 10 general purpose I/O pins per board for filament monitoring, enough for eight sensors. Pins not chosen yet.
 - Filament sensor per lane: an Omron D2F microswitch pushed by a bearing ball. Suggested variant: D2F-01F (gold contacts for signal currents, low operating force).
 
 ## 24 V power
@@ -30,9 +31,10 @@ Two [FYSETC Chameleon X5](https://docs.fysetc.com/en/article/chameleon-x5-12smdt
 | Mean Well LRS-450-24 | 450 W | 18.8 A |
 | Mean Well LRS-600-24 | 600 W | 25 A |
 
-Reference: an **LRS-600-24** in the electronics bay instead of the 200 W supply. With eight tools the load is about 480 W: 384 W heaters, about 6 W for the two tool boards and about 90 W for the rest of the printer (the last two are estimates). An LRS-450-24 is enough for six tools.
+Reference: an **LRS-600-24** in the electronics bay instead of the 200 W supply. With eight tools the load is about 480 W: 384 W heaters, about 6 W for the two tool boards and about 90 W for the rest of the printer (the last two are estimates). An LRS-450-24 is too small for that.
 
-- One 24 V cable, 2.5 mm², with XT60 from the supply to the fanny pack. Fuse it at the supply: 20 A.
+- One 24 V cable, 2.5 mm², with XT60 from the supply to the fanny pack. Fuse it at the supply: 20 A. With eight heaters on, this cable carries about 16 A, 80 % of the fuse: little margin, so check the continuous rating of the fuse used.
+- Dock fans: planned on a separate small board at the front (Adafruit Feather series). Its power and data runs are not designed.
 - Mains inlet fuse: 10 A slow-blow on 230 V, never above the inlet rating. The LRS-600-24 data sheet gives 7.5 A at 230 V, and the bed heater comes on top. The figures differ on 115 V.
 - Set the 115/230 V selector of the supply before first power-up.
 - Size is 225 x 124 x 41 mm against 215 x 115 x 30 mm for the LRS-200-24. New brackets are needed. It has a fan: keep the airflow free.
