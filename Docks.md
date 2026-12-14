@@ -8,7 +8,7 @@ Docks at the front, on a crossbar carried by replacement front idlers, so they m
 
 Based on the [Voron 2.4 CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn, a remix of the ["Chunky Alpaca" tensioners](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners) by TheVoronModder, with the [tensioner cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) by Zett.
 
-These files are not in the repository because no license was verified. Download them from Printables; names and quantities as used in this build are in the [Print list](Print-list).
+The meshes are in [stl/crossbar](https://github.com/bertenvdb/voron-cxchanger/tree/main/stl/crossbar), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names and quantities are in the [Print list](Print-list).
 
 Not checked yet:
 
