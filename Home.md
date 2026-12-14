@@ -1,6 +1,6 @@
 # Voron-CxChanger
 
-A 6-tool hotend changer with front docks for the Voron 2.4 and derived printers, based on CxChanger 6.11.
+An 8-tool hotend changer with front docks for the Voron 2.4 and derived printers, based on CxChanger 6.11.
 
 **Status:** design phase. Not buildable yet.
 
