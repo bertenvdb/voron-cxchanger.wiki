@@ -10,8 +10,8 @@ For builders with **one printer**: change one thing at a time and keep a way bac
 | 3 | New head on its carriage (own design or TAP adapter), one tool. No crossbar, no dock | refit the old carriage and toolhead | real prints are as good as before |
 | 4 | Replace the front idlers and mount the crossbar | refit the stock front idlers and tension the belts again | gantry square, belts equal, one tool prints over the whole reachable bed |
 | 5 | One dock station | prints with one tool | 100 tool changes, cold and hot |
-| 6 | Six stations | prints with one tool | every station is reliable |
-| 7 | Klipper with 6 tools and offsets | | multicolour test print succeeds |
+| 6 | Eight stations | prints with one tool | every station is reliable |
+| 7 | Klipper with 8 tools and offsets | | multicolour test print succeeds |
 
 ## Keep the way back open
 
