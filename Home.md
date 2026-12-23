@@ -1,6 +1,6 @@
 # Voron-CxChanger
 
-An 8-tool hotend changer with front docks for the Voron 2.4 and derived printers, based on CxChanger 6.11.
+A hotend changer with front docks, four tools first and eight later, for the Voron 2.4 and derived printers, based on CxChanger 6.11.
 
 **Status:** design phase. Not buildable yet.
 
@@ -15,4 +15,4 @@ An 8-tool hotend changer with front docks for the Voron 2.4 and derived printers
 - [Roadmap](Roadmap)
 - [Changelog](Changelog)
 
-Files are in the [repository](https://github.com/bertenvdb/voron-cxchanger). Origin and license of every file: [SOURCES.md](https://github.com/bertenvdb/voron-cxchanger/blob/main/SOURCES.md).
+Files are in the [repository](https://github.com/bertenvdb/voron-cxchanger). Origin and license of every file: [SOURCES.md](https://github.com/bertenvdb/voron-cxchanger/blob/main/Docs/SOURCES.md).

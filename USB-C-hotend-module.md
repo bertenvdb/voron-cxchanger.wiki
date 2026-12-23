@@ -20,14 +20,14 @@ An ECAS04 collet instead of a PC4-M6 fitting on the module:
 - lower and lighter on the tool
 - play of the tube in the collet does not affect retraction, because the tool's coupling sits upstream of the drive gears
 
-Neither external design is drawn for it. The module needs its own seat and a clip that keeps the collet closed. A module drawn from the GPL-3.0 holder, not from the CC BY-NC-SA files, can be published in this repository. The rear wall and fanny pack keep PC4-M6.
+Neither external design is drawn for it. The module needs its own seat and a clip that keeps the collet closed. A module drawn from the GPL-3.0 holder, not from the CC BY-NC-SA files, can be published in this repository. Whether the enclosure keeps PC4-M6 fittings is still to be checked.
 
-## Check before buying eight of everything
+## Check before buying all modules
 
-1. **Fit on 6.11.** The remix was published three days after the first 6.11 head and predates the corrected one (2026-09-29). Compare its coupling balls, magnets and hooks with [the 6.11 head](https://github.com/bertenvdb/voron-cxchanger/blob/main/cad/toolhead/printhead-6.11.step).
+1. **Fit on 6.11.** The remix was published three days after the first 6.11 head and predates the corrected one (2026-09-29). Compare its coupling balls, magnets and hooks with [the 6.11 head](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/toolhead/printhead-6.11.step).
 2. **Board pinout.** Find out which contacts carry the heater and which the thermistor, and the current rating.
 3. **Heater current** of the hotend you buy, against the board and cable rating.
-4. **Width** with plug and tube coupling. It sets the [station pitch](Docks) for eight tools.
+4. **Width** with plug and tube coupling. It sets the [station pitch](Docks).
 
 ## Electrical rules
 

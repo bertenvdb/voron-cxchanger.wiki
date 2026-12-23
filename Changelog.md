@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23
+
+- Four tools first, eight later. The bill of materials has a quantity column for each.
+- Docks: taken from CxChanger for RatRig (CC BY-NC 4.0), replacing the own dock plate.
+- One enclosure (controller assembly) replaces the rear wall panel and the fanny pack. It holds one Chameleon X5 and has room for eight modified Mellow MDM filament sensors, instead of Omron D2F switches.
+- The CNC head parts and the extruder motor are ordered. The crossbar parts are in hand.
+- Removed the rear docks option, the own dock plate and the CAN link between two tool controllers from the bill of materials.
+
 ## 2026-12-14
 
 - Eight tools and eight docks instead of six.

@@ -3,7 +3,7 @@
 ## Concept
 
 - One CxChanger 6.11 head with the extruder drive. Only the hotend module changes.
-- Eight hotend modules parked in [docks at the front](Docks), on a crossbar carried by replacement front idlers on the moving gantry.
+- Four hotend modules first, eight later, parked in [docks at the front](Docks), on a crossbar carried by replacement front idlers on the moving gantry.
 - Stock XY joints and frame. The front idlers are replaced.
 - A Cartographer probe on the head. The upstream design probes with a microswitch and needs an empty head for that; with Cartographer the machine can also probe with a tool mounted, so one tool works without any dock.
 - Open: how far the head has to sit from the X beam with this crossbar and dock. See [X carriage](#x-carriage-and-probe).
@@ -12,34 +12,27 @@
 
 ```mermaid
 flowchart LR
-    S[8 spools] -->|PTFE| FP1[Fanny pack PC4-M6]
-    FP1 --> DF[8 filament sensors]
-    DF --> RW[Rear wall PC4-M6]
-    RW -->|PTFE| M[8 hotend modules]
-    M ---|4 wires per tool| A[Chameleon X5 no. 1]
-    M ---|4 wires per tool| B[Chameleon X5 no. 2]
-    A ---|CAN| B
-    PSU[24 V PSU] -->|one XT60 cable| SPLIT[24 V split in the fanny pack]
-    SPLIT --> A
-    SPLIT --> B
+    S[Spools] -->|PTFE| E[Enclosure: filament sensors]
+    E -->|PTFE through the bowden panel| M[Hotend modules]
+    M ---|4 wires per tool| A[Chameleon X5]
+    PSU[24 V PSU] -->|one XT60 cable| A
     PI[Raspberry Pi] -->|USB-C| A
 ```
 
-## Rear wall panel (being designed)
+A second Chameleon X5 on CAN is needed for more than five tools.
 
-- 8x PC4-M6 for filament.
-- Holes for the tool cables. No electrical connectors in the wall.
-- Every cable needs strain relief at the wall. The cables move with the gantry and end directly on the board terminals.
-- Line the holes (grommets or a brush) against chafing and heat loss.
-- Room on the top hat rear wall, from a CAD model: 90 mm free height next to the cutout, 54 mm above it.
-- The eight cables and tubes run from here over the gantry to the front. See [Docks](Docks).
+## Enclosure (controller assembly)
 
-## Fanny pack (being designed)
+An enclosure on the back of the top hat, drawn in [`3D/Designs/controller_assembly.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/controller_assembly.step). Components and file names: [3D/Designs/README.md](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/README.md).
 
-An enclosure on the outside of the rear wall, out of the heated chamber.
-
-- Outside: 8x PC4-M6, 1x XT60 (24 V), 1x USB-C.
-- Inside: two [tool controller boards](Electronics-and-wiring), a fuse per heater output and 8 filament sensors, each an Omron D2F microswitch pushed by a bearing ball.
+- The top hat rear wall has the same cutout as the standard Voron 2.4 rear wall, but at the bottom of the panel. The enclosure closes the print chamber there and is the inlet for the bowden tubes and tool umbilicals of eight tools.
+- Holds the Chameleon X5 main board and IO board, and a 2510 fan that cools the electronics.
+- Room for eight Mellow MDM filament runout/motion sensors, modified to fit side by side in the width of the standard cutout.
+- Printed plugs close the positions that are not used. Printed strain relief for the cables.
+- Meshes in `3D/STL/Enclosure`, `3D/STL/Panels` and `3D/STL/Filament motion sensors`, see the [Print list](Print-list).
+- The cables move with the gantry and end directly on the board terminals, so every cable needs strain relief.
+- The cables and tubes run from here over the gantry to the front. See [Docks](Docks).
+- It is drawn for eight tools. Going from four to eight tools needs a second tool controller and a redesign of the enclosure.
 
 ## Toolhead
 
@@ -55,12 +48,11 @@ The crossbar bracket and dock set how far the head has to sit from the X beam. T
 - An own carriage with Cartographer that has this depth and holds the belts.
 - TAP, after checking the depth.
 
-Details: [cad/x-carriage](https://github.com/bertenvdb/voron-cxchanger/tree/main/cad/x-carriage).
-
 ## Open points
 
-- [Dock spacing](Docks) with the USB-C module, and the bottom part of the dock.
+- [Dock spacing](Docks) with the USB-C module.
 - Clearances of the new crossbar.
 - X carriage: own with Cartographer, or TAP.
 - Method for nozzle XY/Z offset calibration.
 - Power and wiring of the dock fans.
+- Klipper configuration for the Chameleon X5 and the filament sensors, see [Firmware](Firmware).
