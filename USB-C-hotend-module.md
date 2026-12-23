@@ -24,7 +24,7 @@ Neither external design is drawn for it. The module needs its own seat and a cli
 
 ## Check before buying all modules
 
-1. **Fit on 6.11.** The remix was published three days after the first 6.11 head and predates the corrected one (2026-09-29). Compare its coupling balls, magnets and hooks with [the 6.11 head](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/toolhead/printhead-6.11.step).
+1. **Fit on 6.11.** The remix was published three days after the first 6.11 head and predates the corrected one (2026-09-29). Compare its coupling balls, magnets and hooks with [the 6.11 head](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/CAD/toolhead/printhead-6.11.step).
 2. **Board pinout.** Find out which contacts carry the heater and which the thermistor, and the current rating.
 3. **Heater current** of the hotend you buy, against the board and cable rating.
 4. **Width** with plug and tube coupling. It sets the [station pitch](Docks).

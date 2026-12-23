@@ -23,7 +23,7 @@ A second Chameleon X5 on CAN is needed for more than five tools.
 
 ## Enclosure (controller assembly)
 
-An enclosure on the back of the top hat, drawn in [`3D/Designs/controller_assembly.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/controller_assembly.step). Components and file names: [3D/Designs/README.md](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/README.md).
+An enclosure on the back of the top hat, drawn in [`3D/CAD/controller_assembly.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/CAD/controller_assembly.step). Components and file names: [3D/CAD/README.md](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/CAD/README.md).
 
 - The top hat rear wall has the same cutout as the standard Voron 2.4 rear wall, but at the bottom of the panel. The enclosure closes the print chamber there and is the inlet for the bowden tubes and tool umbilicals of eight tools.
 - Holds the Chameleon X5 main board and IO board, and a 2510 fan that cools the electronics.

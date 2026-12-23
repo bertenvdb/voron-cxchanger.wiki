@@ -18,7 +18,7 @@ Not checked yet:
 
 ## Docks
 
-The docks come from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) by Jung Gun Ahn, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): **no commercial use**. The source file is in [Source Files](https://github.com/bertenvdb/voron-cxchanger/tree/main/Source%20Files), the extracted docks in [`3D/Designs/tools_and_docks.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/tools_and_docks.step).
+The docks come from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) by Jung Gun Ahn, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): **no commercial use**. The source file is in [Source Files](https://github.com/bertenvdb/voron-cxchanger/tree/main/Source%20Files), the extracted docks in [`3D/CAD/tools_and_docks.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/CAD/tools_and_docks.step).
 
 The extract has **four stations at a pitch of 30 mm** and is 120 mm wide (measured from the CAD). That is enough for the first four tools. For eight tools the docks have to be extended or doubled. There is no STL export of the docks yet.
 

@@ -98,11 +98,11 @@ Column **Funssor kit** refers to the [Funssor CxChanger 6.11 CNC kit](https://fu
 
 | Item | Qty 4 tools | Qty 8 tools | Funssor kit | Note |
 |---|---:|---:|---|---|
-| Round head pin with M3 female thread, OD 5, length 18-20 | 4 | 8 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README). Upstream dock BOM; check against 3D/Designs/tools_and_docks.step |
-| N52 magnet 6 x 4 | 4 | 8 | No | Upstream dock BOM; check against 3D/Designs/tools_and_docks.step |
-| 2510 fan 24 V (dock cooling) | 4 | 8 | No | Upstream dock BOM; check against 3D/Designs/tools_and_docks.step |
-| Silicone strip 10 x 2 mm, about 160 mm | TBD | 1 | No | Scaled from 120 mm for six stations; check against 3D/Designs/tools_and_docks.step |
-| Dock screws, inserts and T-nuts | TBD | TBD | No | To be completed from 3D/Designs/tools_and_docks.step |
+| Round head pin with M3 female thread, OD 5, length 18-20 | 4 | 8 | No | Sources disagree: 18 (upstream BOM) or 20 (upstream README). Upstream dock BOM; check against 3D/CAD/tools_and_docks.step |
+| N52 magnet 6 x 4 | 4 | 8 | No | Upstream dock BOM; check against 3D/CAD/tools_and_docks.step |
+| 2510 fan 24 V (dock cooling) | 4 | 8 | No | Upstream dock BOM; check against 3D/CAD/tools_and_docks.step |
+| Silicone strip 10 x 2 mm, about 160 mm | TBD | 1 | No | Scaled from 120 mm for six stations; check against 3D/CAD/tools_and_docks.step |
+| Dock screws, inserts and T-nuts | TBD | TBD | No | To be completed from 3D/CAD/tools_and_docks.step |
 | Controller board for the dock fans | 1 | 1 | No | Idea: Adafruit Feather series board at the front; wiring not designed |
 
 ## Enclosure (controller assembly)

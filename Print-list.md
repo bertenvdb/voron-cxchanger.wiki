@@ -17,7 +17,7 @@ In [`3D/STL/crossbar`](https://github.com/bertenvdb/voron-cxchanger/tree/main/3D
 
 ## Enclosure (controller assembly)
 
-Exported from [`controller_assembly.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/Designs/controller_assembly.step) with `3D/export_stl.py`, in assembly coordinates: turn each part to a printable orientation yourself. The quantity in the file name is the number of identical bodies in the model; the model has room for eight tools.
+Exported from [`controller_assembly.step`](https://github.com/bertenvdb/voron-cxchanger/blob/main/3D/CAD/controller_assembly.step) with `3D/export_stl.py`, in assembly coordinates: turn each part to a printable orientation yourself. The quantity in the file name is the number of identical bodies in the model; the model has room for eight tools.
 
 | File | Qty | Remarks |
 |---|---:|---|
@@ -43,13 +43,13 @@ The sensor parts are the modified Mellow MDM, not under a license that allows re
 
 | File | Qty | Remarks |
 |---|---:|---|
-| Docks (`3D/Designs/tools_and_docks.step`) | 1 | No STL yet. CC BY-NC 4.0. [Spacing](Docks) not verified with the USB-C module |
+| Docks (`3D/CAD/tools_and_docks.step`) | 1 | No STL yet. CC BY-NC 4.0. [Spacing](Docks) not verified with the USB-C module |
 
 ## Print when the CNC head is in
 
 | File | Qty | Remarks |
 |---|---:|---|
-| Part cooling duct | 1 | Part of `3D/Designs/toolhead/printhead-6.11.step` ("Part cooling duct (modified)"), no STL. The carriage and probe choice may force changes |
+| Part cooling duct | 1 | Part of `3D/CAD/toolhead/printhead-6.11.step` ("Part cooling duct (modified)"), no STL. The carriage and probe choice may force changes |
 | USB-C hotend module (external download) | 1, then 3 or 7 | Build and test one before printing the rest. Four tools first, eight later |
 
 ## Still to be designed
